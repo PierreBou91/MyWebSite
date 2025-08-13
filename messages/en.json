@@ -1,0 +1,65 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "blog": "Blog",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "HomePage": {
+    "title": "Pierre's Developer Portfolio",
+    "subtitle": "Full-stack developer passionate about creating amazing digital experiences",
+    "cta": "View My Work",
+    "featuredProjects": "Featured Projects",
+    "recentPosts": "Recent Blog Posts"
+  },
+  "About": {
+    "title": "About Me",
+    "subtitle": "Get to know more about my journey and passion for development",
+    "intro": "Hello! I'm Pierre, a passionate full-stack developer with a love for creating innovative digital solutions.",
+    "skills": "Skills & Technologies",
+    "experience": "Experience",
+    "education": "Education",
+    "interests": "When I'm not coding for my clients, I enjoy exploring new technologies, contributing to open source projects, paragliding, and traveling."
+  },
+  "Technologies": {
+    "languages": "Languages",
+    "cloudServices": "Cloud Services",
+    "tools": "Tools",
+    "databases": "Databases",
+    "frameworks": "Frameworks",
+    "interests": "Interests",
+    "systemsProgramming": "Systems programming",
+    "webDevelopment": "Web development",
+    "openSource": "Open source",
+    "fullStackDevelopment": "Full stack development",
+    "networking": "Networking",
+    "devOps": "DevOps",
+    "operatingSystems": "Operating systems"
+  },
+  "Experience": {
+    "freelanceFullStackDev": "Freelance Full-Stack Developer",
+    "supportDeploymentDirector": "Support and Deployment Director",
+    "emergenceTech": "Emergence Tech",
+    "milvue": "Milvue",
+    "freelanceDescription": "Building innovative systems and web applications using modern technologies. Focused on performance, scalability, and user experience.",
+    "milvueDescription": "Oversaw support and deployment teams, ensuring high-quality service delivery and customer satisfaction."
+  },
+  "Contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's discuss your next project or just say hello",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "success": "Message sent successfully!",
+    "error": "Error sending message. Please try again."
+  },
+  "Common": {
+    "readMore": "Read More",
+    "viewProject": "View Project",
+    "backToHome": "Back to Home",
+    "viewAllProjects": "View All Projects",
+    "viewAllPosts": "View All Posts"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "Navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "blog": "Blog",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "HomePage": {
+    "title": "Portfolio de Pierre - Développeur",
+    "subtitle": "Développeur full-stack passionné par la création d'expériences numériques extraordinaires",
+    "cta": "Voir Mes Projets",
+    "featuredProjects": "Projets à la une",
+    "recentPosts": "Articles Récents"
+  },
+  "About": {
+    "title": "À Propos de Moi",
+    "subtitle": "Découvrez mon parcours et ma passion pour le développement",
+    "intro": "Salut ! Je suis Pierre, un développeur passionné par la mise au point de solutions numériques innovantes.",
+    "skills": "Compétences & Technologies",
+    "experience": "Expérience",
+    "education": "Formation",
+    "interests": "Quand je ne code pas pour mes clients, j'aime explorer de nouvelles technologies, contribuer à des projets open source, faire du parapente et voyager."
+  },
+  "Technologies": {
+    "languages": "Langages",
+    "cloudServices": "Services Cloud",
+    "tools": "Outils",
+    "databases": "Bases de données",
+    "frameworks": "Frameworks",
+    "interests": "Centres d'intérêt",
+    "systemsProgramming": "Programmation système",
+    "webDevelopment": "Développement web",
+    "openSource": "Open source",
+    "fullStackDevelopment": "Développement full stack",
+    "networking": "Réseaux",
+    "devOps": "DevOps",
+    "operatingSystems": "Systèmes d'exploitation"
+  },
+  "Experience": {
+    "freelanceFullStackDev": "Développeur Full-Stack Freelance",
+    "supportDeploymentDirector": "Directeur Support et Déploiement",
+    "emergenceTech": "Emergence Tech",
+    "milvue": "Milvue",
+    "freelanceDescription": "Développement de systèmes innovants et d'applications web utilisant des technologies modernes. Focalisé sur la performance, la scalabilité et l'expérience utilisateur.",
+    "milvueDescription": "Supervision des équipes support et déploiement, garantissant une livraison de service de haute qualité et la satisfaction client."
+  },
+  "Contact": {
+    "title": "Entrons en Contact",
+    "subtitle": "Discutons de votre prochain projet ou dites simplement bonjour",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "send": "Envoyer le Message",
+    "success": "Message envoyé avec succès !",
+    "error": "Erreur lors de l'envoi du message. Veuillez réessayer."
+  },
+  "Common": {
+    "readMore": "Lire l'article",
+    "viewProject": "Voir le projet",
+    "backToHome": "Retour à l'accueil",
+    "viewAllProjects": "Voir tous les projets",
+    "viewAllPosts": "Voir tous les articles"
+  }
+}
